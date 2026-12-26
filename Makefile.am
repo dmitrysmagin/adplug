@@ -83,6 +83,7 @@ src_libadplug_la_SOURCES = \
 	src/rol.cpp \
 	src/s3m.cpp \
 	src/sa2.cpp \
+	src/sci.cpp \
 	src/sng.cpp \
 	src/sop.cpp \
 	src/surroundopl.cpp \
@@ -140,6 +141,7 @@ pkginclude_HEADERS = \
 	src/raw.h \
 	src/s3m.h \
 	src/sa2.h \
+	src/sci.h \
 	src/sng.h \
 	src/u6m.h \
 	src/player.h \
@@ -325,6 +327,9 @@ EXTRA_DIST += \
 	test/testref/canonind.ref \
 	test/testref/CHILD1.ref \
 	test/testmus/CHILD1.XSM \
+	test/testmus/cc1_arabic2.sci \
+	test/testmus/cc1patch.003 \
+	test/testref/cc1_arabic2.ref \
 	test/testmus/CHIP.MTR \
 	test/testref/CHIP.ref \
 	test/testmus/crusader.raw \
@@ -375,6 +380,9 @@ EXTRA_DIST += \
 	test/testmus/icepatch.003 \
 	test/testref/ice_thnk.ref \
 	test/testmus/ice_thnk.sci \
+	test/testmus/kq1_piano.sci \
+	test/testmus/kq1patch.003 \
+	test/testref/kq1_piano.ref \
 	test/testmus/implay.bnk \
 	test/testmus/inc.raw \
 	test/testref/inc.ref \

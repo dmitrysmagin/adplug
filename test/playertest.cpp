@@ -60,7 +60,9 @@ static const char *filelist[] = {
   "CHILD1.XSM",		// eXtra Simple Music
   "DTM-TRK1.DTM",	// DeFy Adlib Tracker
   "fdance03.dmo",	// TwinTrack
-  "ice_thnk.sci",	// Sierra
+  "ice_thnk.sci",	// Sierra SCI0 (AdLib mask, bend, hold, 4B/4E)
+  "cc1_arabic2.sci",	// Sierra SCI0 (heavy pitch bend, mixed MT-32/AdLib)
+  "kq1_piano.sci",	// Sierra SCI0 (AdLib uses one channel; MT-32 parts filtered)
   "inc.raw",		// RAW
   "crusader.raw",	// RAW (non-standard clock rate)
   "GENORI.LDS",		// Loudness (older)
